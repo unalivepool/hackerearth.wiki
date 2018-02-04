@@ -8,7 +8,7 @@ Scope:
 
 Current Sprint Scope:
 1. Start scope is only what T-Shirt goes with what Jeans.
-2. 
+2. Get the models working in a 101 mode, where we have metrics defined, a simple model defined, and a place to write code.
 
 Out of scope:
 1. Shirts and other apparels.
