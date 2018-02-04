@@ -18,4 +18,5 @@ Questions:
 1. What is intelligence here?
 We will not have a one to one mapping of T-shirt to Jeans. Instead, we plan to have intelligence around attributes, the 2nd model(Style mapping of attribute) to enable us a prediction of the desired output.
 
-Feel free to add more questions and add label 'inputs needed' and we can add answers here.
+Feel free to add more questions and we can add answers here. 
+***
