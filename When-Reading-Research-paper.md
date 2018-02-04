@@ -3,6 +3,8 @@ When Reading Research paper, something to get you started:
 Is the research paper good?
 Focus on abstract, start where the author specifies the content of paper. 
 Some examples:
+
+
 **In this paper, we propose a fully automated system that is capable of** generating a list of nameable attributes for clothes on the human body in unconstrained images. 
 
 **In our work,**
